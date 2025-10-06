@@ -1,4 +1,4 @@
-const jimp = require("jimp");
+const jimp = require('jimp');
 
 async function encodeImage(image, messageBits) {
   const pixel = image.bitmap.data;
@@ -8,7 +8,7 @@ async function encodeImage(image, messageBits) {
   const maxImageSize = width * height * 3;
 
   if (messageBits.length > maxImageSize) {
-    return new Error({ message: "Message length too long." });
+    return new Error({ message: 'Message length too long.' });
   }
 
   let bitIndex = 0;
@@ -40,7 +40,8 @@ async function encodeImage(image, messageBits) {
     }
   });
 
-  return await image.write("assets/images/encodedBoy.png");
+  // No longer save to hardcoded path. Return image object for controller to save.
+  return image;
 }
 
 module.exports = encodeImage;

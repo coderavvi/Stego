@@ -1,5 +1,15 @@
 {
   "dependencies": {
-    "crypto": "^1.0.1"
+    "crypto": "^1.0.1",
+    "lucide-react": "^0.544.0"
+  },
+  "scripts": {
+    "start": "node backend/app.js",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
   }
 }
